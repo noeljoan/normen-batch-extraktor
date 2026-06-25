@@ -7,7 +7,7 @@
 
 Ein hochpräzises, vollständig datenschutzkonformes Desktop-Werkzeug zur automatisierten Metadaten-Extraktion aus pdf Dokumenten. 
 
-Durch die Kombination aus hochauflösender Bild-Vorschaltung (PyMuPDF + Tesseract) und einem **lokalen Sprachmodell** verarbeitet und versteht das Programm Dokumente wie ein menschliches Auge und Gehirn – komplett ohne Internetverbindung und lauffähig als eigenständige Windows-Anwendung (`.exe`).
+Durch die Kombination aus hochauflösender Bild-Vorschaltung (PyMuPDF + Tesseract) und einem **lokalen Sprachmodell** verarbeitet und versteht das Programm Dokumente wie ein menschliches Auge – komplett ohne Internetverbindung und lauffähig als eigenständige Windows-Anwendung (`.exe`).
 
 ---
 
