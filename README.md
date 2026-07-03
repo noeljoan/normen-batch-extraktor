@@ -85,4 +85,5 @@ Das Tool bereinigt fehlerhafte Anhängsel vollautomatisch:
 ## 📄 Lizenz & Autor
 
 - **Autor:** Noel Joan
-- **Lizenz:** MIT-Lizenz – Freie Verwendung, Modifikation und Weitergabe für private sowie kommerzielle Zwecke.
+- Freie Verwendung, Modifikation und Weitergabe für private sowie kommerzielle Zwecke.
+- Dieses Projekt steht unter der MIT-Lizenz – siehe [LICENSE](LICENSE) Datei für Details.
